@@ -1,0 +1,31 @@
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.45.0
+accelerate>=0.26.0
+deepspeed>=0.14.0
+peft>=0.10.0
+trl>=0.8.0
+
+# Vision & Video
+decord>=0.6.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+imageio>=2.31.0
+
+# CLIP for retrieval
+open-clip-torch>=2.24.0
+
+# LLM APIs (optional)
+openai>=1.0.0
+
+# Data & Training
+datasets>=2.16.0
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# Utils
+tqdm>=4.66.0
+pyyaml>=6.0.1
+einops>=0.7.0
+sentencepiece>=0.1.99
